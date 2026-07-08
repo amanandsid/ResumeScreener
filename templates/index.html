@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Screening</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Screening</h1>
+
+    <label>Input Resume Folder</label>
+    <input type="text"
+           id="inputFolder"
+           placeholder="C:\Resumes">
+
+    <label>Output Folder</label>
+    <input type="text"
+           id="outputFolder"
+           placeholder="C:\Output">
+
+    <label>Job Description</label>
+
+    <textarea id="jobDescription"
+              rows="12"
+              placeholder="Paste Job Description here"></textarea>
+
+    <button onclick="submitData()">
+        Analyze Resumes
+    </button>
+
+    <div id="status">
+        Ready to process resumes...
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
