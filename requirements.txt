@@ -2,4 +2,8 @@
 #if you dont have permission to execute the Activate.ps1 script Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 #go back to the terminal and run .venv\Scripts\Activate.ps1 to activate the virtual environment
 #go back to the main folder and run python -m pip install --upgrade pip to upgrade pip and other extension
-#Change the interpre
+#Change the interpreter
+
+python -m pip install langchain_core langchain_text_splitters langchain_community langchain_google_genai
+python -m pip install dotenv pandas
+python -m chromadb
